@@ -2,6 +2,8 @@
 
 An interactive programming tutor powered by LangChain + Groq (LLaMA 3.1)
 
+![alt text](images/image.png)
+
 ## Features
 - 💬 Multi-turn conversation with memory
 - 🧑‍💻 Language-specific tutoring (Python, JS, SQL...)
@@ -14,15 +16,3 @@ An interactive programming tutor powered by LangChain + Groq (LLaMA 3.1)
 - **Groq** - LLaMA 3.1 8B (fast inference)
 - **Streamlit** - Frontend UI
 
-## Setup
-\`\`\`bash
-pip install langchain langchain-groq streamlit python-dotenv
-\`\`\`
-Create `.env`:
-\`\`\`
-GROQ_API_KEY=your_key_here
-\`\`\`
-Run:
-\`\`\`bash
-streamlit run app.py
-\`\`\`
